@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: seedly-deployment
+  labels:
+    app: seedly
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: seedly
+  template:
+    metadata:
+      labels:
+        app: seedly
+    spec:
+      containers:
+      - name: seedly
+        image: umang30/seedly_bcknd
+        ports: 5001
+        - containerPort: 80
