@@ -17,5 +17,5 @@ spec:
       containers:
       - name: seedly
         image: umang30/seedly_bcknd
-        ports: 5001
-        - containerPort: 80
+        ports: 
+        - containerPort: 5001
